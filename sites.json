@@ -1,0 +1,22 @@
+[
+  {
+    "id": "shop",
+    "url": "http://127.0.0.1:8766/shop"
+  },
+  {
+    "id": "clinic",
+    "url": "http://127.0.0.1:8766/clinic"
+  },
+  {
+    "id": "blog",
+    "url": "http://127.0.0.1:8766/blog"
+  },
+  {
+    "id": "portfolio",
+    "url": "http://127.0.0.1:8766/portfolio"
+  },
+  {
+    "id": "booking",
+    "url": "http://127.0.0.1:8766/booking"
+  }
+]

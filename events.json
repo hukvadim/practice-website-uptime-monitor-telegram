@@ -1,0 +1,90 @@
+[
+  {
+    "minute": 0,
+    "site": "shop",
+    "status": 200,
+    "expected": []
+  },
+  {
+    "minute": 0,
+    "site": "clinic",
+    "status": 301,
+    "expected": []
+  },
+  {
+    "minute": 0,
+    "site": "blog",
+    "status": 502,
+    "expected": [
+      "down"
+    ]
+  },
+  {
+    "minute": 0,
+    "site": "portfolio",
+    "status": 200,
+    "expected": []
+  },
+  {
+    "minute": 0,
+    "site": "booking",
+    "status": "timeout",
+    "expected": [
+      "down"
+    ]
+  },
+  {
+    "minute": 5,
+    "site": "blog",
+    "status": 502,
+    "expected": []
+  },
+  {
+    "minute": 5,
+    "site": "shop",
+    "status": 502,
+    "expected": [
+      "down"
+    ]
+  },
+  {
+    "minute": 10,
+    "site": "shop",
+    "status": 502,
+    "restart": true,
+    "expected": []
+  },
+  {
+    "minute": 10,
+    "site": "blog",
+    "status": 200,
+    "expected": [
+      "recovered"
+    ],
+    "duration": 10
+  },
+  {
+    "minute": 15,
+    "site": "shop",
+    "status": 301,
+    "expected": [
+      "recovered"
+    ],
+    "duration": 10
+  },
+  {
+    "minute": 15,
+    "site": "booking",
+    "status": "timeout",
+    "expected": []
+  },
+  {
+    "minute": 20,
+    "site": "booking",
+    "status": 200,
+    "expected": [
+      "recovered"
+    ],
+    "duration": 20
+  }
+]
